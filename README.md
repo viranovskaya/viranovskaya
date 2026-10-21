@@ -1,6 +1,6 @@
 # Hi, I'm Daria
 
-I am a scientific Python developer and computational neuroscience researcher. I build tested research software for neurodata, time-series analysis, model evaluation, and reproducible scientific workflows.
+I am a scientific Python developer and computational neuroscience researcher based in Vienna, Austria. I build tested research software for neurodata, time-series analysis, model evaluation, and reproducible scientific workflows.
 
 I work on problems where numerical correctness, data provenance, validation, and clear reporting matter. My background includes EEG and sleep research, experimental design, statistics, and computational neuroscience.
 
