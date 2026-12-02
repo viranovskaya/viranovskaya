@@ -4,9 +4,10 @@ I'm a scientific Python developer in Vienna working in computational neuroscienc
 
 ## Recent upstream work
 
-I have **30+ merged pull requests across 15 external scientific Python and neuroinformatics repositories**. A few examples:
+I have contributed **35+ merged pull requests across 15+ external scientific Python and neuroinformatics repositories**. A few examples:
 
 - **MNE-Python:** [read SNIRF data marked `A.U.` without rescaling](https://github.com/mne-tools/mne-python/pull/14532) and [update Infomax ICA tests for newer SciPy versions](https://github.com/mne-tools/mne-python/pull/14559). The latter changed the tests, not the algorithm.
+- **SleepECG:** [list PhysioNet and NSRR record IDs](https://github.com/cbrnr/sleepecg/pull/360) without downloading recordings. The IDs can be passed directly to the dataset readers.
 - **Braindecode:** [show how to switch prediction targets and select recordings](https://github.com/braindecode/braindecode/pull/1596) in an executable tutorial using the existing dataset API.
 - **statsmodels:** [test month labels against the active system locale](https://github.com/statsmodels/statsmodels/pull/10677), without hard-coding how abbreviations must be spelled.
 - **YASA:** [compare sleep-event intervals using one-to-one overlap matching](https://github.com/raphaelvallat/yasa/pull/278). A single reference event cannot count as several true positives.
